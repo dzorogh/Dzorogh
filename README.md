@@ -13,8 +13,8 @@ Moscow (Remote) · [Telegram @dzorogh](https://t.me/dzorogh) · [LinkedIn](https
 ### Production Impact
 - **Multi-tenant enterprise platform (10 countries, ~1,000 MAU / ~500 DAU):** custom Jira-replacement tracker (cross-tenant tasks, nested checklists, multi-assignees, custom design system), PIM (tens of thousands of SKUs), OMS, and international logistics.
 - **ClickHouse analytics (OLTP/OLAP split):** interactive dashboards over tens of millions of deals accelerated from **tens of seconds → 100 ms**.
-- **High-load e-commerce (~1M MAU):** eliminated daily outages and cut page load from **4–5s → ~1s** (Cloudflare edge caching, critical-path E2E tests, dynamic image optimization).
-- **AI-native engineering economics:** cut team AI tooling spend **3× ($3,000 → $1,000/mo)** via Claude Team + Codex governance; solo-shipped a **~30-screen logistics module in 1 month** vs estimated 3–4 months by 3–4 engineers.
+- **High-load e-commerce (~1M MAU):** eliminated daily outages, stabilized feature rollouts, established a structured waterfall delivery workflow with clear team priorities, and cut page load from **4–5s → ~1s** (Cloudflare edge caching, critical-path & checkout E2E tests, dynamic image optimization).
+- **AI-native delivery in production:** rolled out BMAD, automated GitLab AI code review, in-chat dev bot, and AI support bot (comparable task estimates dropped **13 → 5 SP**); solo-shipped a **~30-screen international logistics module in 1 month** vs estimated 3–4 months by 3–4 engineers.
 - **Scale & Founder DNA:** grew cross-functional engineering **8 → 22** (4 leads, 6 promoted to senior/lead), currently leading a 7-senior core while staying ~50% hands-on. Previously **Co-Founder & CTO at Total Apple** (10 years, ERP for **100,000+ repairs**, business successfully sold in 2022).
 
 ### Core Stack
